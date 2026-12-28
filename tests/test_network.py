@@ -97,7 +97,7 @@ def test_graph_building():
     print("graph building ok")
 
 
-def test_network_analysis():
+def build_network_result():
     events, topics = build_scenario()
     result, graph = analyze_network(events, topics)
     assert result["status"] == "ok", result["status"]
@@ -141,7 +141,13 @@ def test_network_analysis():
     return result
 
 
-def test_propagation(result):
+def test_network_analysis():
+    build_network_result()
+
+
+def test_propagation():
+    events, topics = build_scenario()
+    result, _ = analyze_network(events, topics)
     propagation = {item["topic_id"]: item for item in result["propagation"]}
     t1 = propagation["topic_01"]
     assert t1["communities_reached"] == 3
@@ -186,7 +192,7 @@ def test_limitations_and_edge_cases():
 
 if __name__ == "__main__":
     test_graph_building()
-    analysis = test_network_analysis()
-    test_propagation(analysis)
+    test_network_analysis()
+    test_propagation()
     test_limitations_and_edge_cases()
     print("all network tests passed")

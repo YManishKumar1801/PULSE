@@ -241,22 +241,12 @@ Signals need enough data spread over time. With too few messages, or messages fr
 ## Tests
 
 ```
-python tests/test_audience.py
-python tests/test_trends.py
-python tests/test_network.py
-python tests/test_fusion.py
-python tests/test_explain.py
-python tests/test_overview.py
-python tests/test_evaluation.py
-python tests/test_resilience.py
-python tests/test_nlp_robustness.py
-python tests/test_security.py
-python tests/test_worker.py
-python tests/test_ingestion_sources.py
-python tests/test_ui_sentiment.py
+python -m pip install -r requirements-test.txt
+python -m pytest tests -q
+python check_security.py
 ```
 
-Most of them also run with `python -m pytest tests -q`. Two helper functions in `test_audience.py` and `test_network.py` take arguments and are meant to be run through their own script, not collected by pytest.
+The suite includes synthetic and stubbed tests for the analysis pipeline, ingestion, storage behavior, the worker, the dashboard helpers, evaluation metrics and security scanning. It does not need network access, API keys, a database or model downloads. The sentiment models are stubbed in tests; the suite does not measure sentiment accuracy. `python check_security.py` separately scans the project for hardcoded secrets and tracked sensitive files.
 
 The tests use synthetic data and stubbed models and do not need network access, API keys or model downloads. `python check_security.py` scans the project for hardcoded secrets and tracked sensitive files.
 
@@ -281,16 +271,16 @@ Results on the project's own labelled sample: **not yet recorded in this README.
 python evaluation/trend_benchmark.py
 ```
 
-This plants one surging topic into simulated background chatter (20 scenarios: 10 with a planted topic, 10 without) and checks whether the detector flags it. In the run recorded for this README (10 planted and 10 control scenarios, 6 hour checkpoint resolution):
+This plants one surging topic into simulated background chatter and checks whether the detector flags it. In the recorded run (20 planted and 20 control scenarios, 6 hour checkpoint resolution):
 
 | Measure | Result |
 |---|---|
-| Planted topic detected | 10 of 10 scenarios |
+| Planted topic detected | 20 of 20 scenarios |
 | Median detection latency | 12 hours after the surge began |
-| False flags per control checkpoint | 0.186 |
-| Share of flags that were on the planted topic | 0.634 |
+| False flags per control checkpoint | 0.207 |
+| Share of flags that were on the planted topic | 0.639 |
 
-This only shows that the detector reacts to a known surge in simulated data. It is not accuracy on real conversations. Before the significance check was added, the same benchmark produced 1.2 false flags per control checkpoint on a 6-scenario run.
+This only shows that the detector reacts to a known surge in simulated data. It is not accuracy on real conversations. The full run output is in `evaluation/results/trend_benchmark.json`.
 
 ### System performance
 
