@@ -30,6 +30,7 @@ from intelligence.trends import detect_topic_trends
 from ui_sentiment import (
     mood_bar_html,
     compare_summary_html,
+    keyword_pill_html,
     language_name,
     overall_headline,
     ranked_bars_html,
@@ -793,7 +794,7 @@ def render_result(result, key_prefix, show_summary=True):
     counts = result["counts"]
     total = result["total"]
 
-    st.markdown(f"<span class='keyword-pill'>{result['keyword']}</span>", unsafe_allow_html=True)
+    st.markdown(keyword_pill_html(result["keyword"]), unsafe_allow_html=True)
     st.markdown("<div style='height:6px;'></div>", unsafe_allow_html=True)
     st.markdown(f"<p style='color:#5F5E5A;font-size:13px;margin:0 0 20px 0;'>{total} data points · {len(result['videos'])} YouTube videos · {len(result['news_articles'])} news articles</p>", unsafe_allow_html=True)
 

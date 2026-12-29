@@ -25,6 +25,10 @@ def percentages(counts, total):
     return {label: round(value * 100) for label, value in fractions(counts, total).items()}
 
 
+def keyword_pill_html(keyword):
+    return f"<span class='keyword-pill'>{html.escape(str(keyword))}</span>"
+
+
 def dominant_label(pcts):
     best = max(LABELS, key=lambda label: pcts[label])
     return best

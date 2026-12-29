@@ -10,6 +10,7 @@ from ui_sentiment import (
     stacked_bars_html,
     compare_headline,
     compare_summary_html,
+    keyword_pill_html,
     dominant_label,
     mood_phrase,
     percentages,
@@ -24,6 +25,12 @@ def test_percentages():
     assert dominant_label(pcts) == "Neutral"
     assert mood_phrase({"Positive": 60, "Neutral": 30, "Negative": 10}) == "Mostly positive"
     print("percentages ok")
+
+
+def test_keyword_pill_escapes_script_markup():
+    markup = keyword_pill_html('<script>alert("x")</script>')
+    assert '&lt;script&gt;alert(&quot;x&quot;)&lt;/script&gt;' in markup
+    assert "<script>" not in markup
 
 
 def test_single_summary():
