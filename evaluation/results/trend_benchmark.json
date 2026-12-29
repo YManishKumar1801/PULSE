@@ -1,0 +1,4317 @@
+{
+  "generated_at": "2026-12-28T10:25:20+00:00",
+  "summary": {
+    "planted_scenarios": 20,
+    "control_scenarios": 20,
+    "latency_resolution_hours": 6,
+    "trend_detector": {
+      "detection_rate": 1.0,
+      "median_detection_latency_hours": 12.0,
+      "flags_total": 158,
+      "flags_on_planted_topic": 101,
+      "false_flags": 57,
+      "precision_of_flags": 0.639,
+      "false_flags_per_control_checkpoint": 0.207
+    },
+    "pulse_signals": {
+      "detection_rate": 1.0,
+      "median_detection_latency_hours": 12.0,
+      "flags_total": 158,
+      "flags_on_planted_topic": 101,
+      "false_flags": 57,
+      "precision_of_flags": 0.639,
+      "false_flags_per_control_checkpoint": 0.207
+    }
+  },
+  "notes": [
+    "Synthetic benchmark: one topic is planted into simulated background chatter and the detector is asked to find it.",
+    "It measures whether the trend detector reacts to a known surge. It does not measure accuracy on real-world data.",
+    "A flag counts as correct only if the flagged topic shares at least two terms with the planted vocabulary."
+  ],
+  "runs": {
+    "planted": [
+      {
+        "seed": 1,
+        "planted": true,
+        "events": 837,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 2,
+        "planted": true,
+        "events": 800,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 3,
+        "planted": true,
+        "events": 836,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 4,
+        "planted": true,
+        "events": 789,
+        "first_detection_hours": 6,
+        "first_signal_hours": 6,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 2,
+              "total_flags": 3
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 2,
+              "total_flags": 3
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 5,
+        "planted": true,
+        "events": 790,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 6,
+        "planted": true,
+        "events": 870,
+        "first_detection_hours": 6,
+        "first_signal_hours": 6,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 7,
+        "planted": true,
+        "events": 844,
+        "first_detection_hours": 18,
+        "first_signal_hours": 18,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 8,
+        "planted": true,
+        "events": 757,
+        "first_detection_hours": 6,
+        "first_signal_hours": 6,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 9,
+        "planted": true,
+        "events": 821,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 10,
+        "planted": true,
+        "events": 807,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 11,
+        "planted": true,
+        "events": 799,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 12,
+        "planted": true,
+        "events": 770,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 13,
+        "planted": true,
+        "events": 786,
+        "first_detection_hours": 18,
+        "first_signal_hours": 18,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 14,
+        "planted": true,
+        "events": 792,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 2,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 2,
+              "total_flags": 2
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 15,
+        "planted": true,
+        "events": 817,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 16,
+        "planted": true,
+        "events": 862,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 17,
+        "planted": true,
+        "events": 793,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 18,
+        "planted": true,
+        "events": 874,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 19,
+        "planted": true,
+        "events": 787,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 1,
+              "total_flags": 2
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 20,
+        "planted": true,
+        "events": 792,
+        "first_detection_hours": 12,
+        "first_signal_hours": 12,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": true,
+              "false_flags": 0,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      }
+    ],
+    "control": [
+      {
+        "seed": 1001,
+        "planted": false,
+        "events": 696,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1002,
+        "planted": false,
+        "events": 710,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1003,
+        "planted": false,
+        "events": 666,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1004,
+        "planted": false,
+        "events": 706,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1005,
+        "planted": false,
+        "events": 682,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1006,
+        "planted": false,
+        "events": 725,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1007,
+        "planted": false,
+        "events": 755,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1008,
+        "planted": false,
+        "events": 734,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1009,
+        "planted": false,
+        "events": 754,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1010,
+        "planted": false,
+        "events": 707,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1011,
+        "planted": false,
+        "events": 732,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1012,
+        "planted": false,
+        "events": 731,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1013,
+        "planted": false,
+        "events": 733,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1014,
+        "planted": false,
+        "events": 728,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1015,
+        "planted": false,
+        "events": 734,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1016,
+        "planted": false,
+        "events": 715,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1017,
+        "planted": false,
+        "events": 733,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1018,
+        "planted": false,
+        "events": 683,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1019,
+        "planted": false,
+        "events": 728,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      },
+      {
+        "seed": 1020,
+        "planted": false,
+        "events": 743,
+        "first_detection_hours": null,
+        "first_signal_hours": null,
+        "checkpoints": [
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 0
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 6
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 12
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 18
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 0,
+              "total_flags": 0
+            },
+            "hour_after_plant": 24
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 2,
+              "total_flags": 2
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 2,
+              "total_flags": 2
+            },
+            "hour_after_plant": 30
+          },
+          {
+            "status": "ok",
+            "trend": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "signal": {
+              "planted_flagged": false,
+              "false_flags": 1,
+              "total_flags": 1
+            },
+            "hour_after_plant": 36
+          }
+        ]
+      }
+    ]
+  }
+}
