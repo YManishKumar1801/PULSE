@@ -58,7 +58,7 @@ def make_events(per_topic=40, seed=7):
     return events
 
 
-def test_segments():
+def build_segment_result():
     events = make_events()
     result = build_audience_segments(events)
     assert result["status"] == "ok", result["status"]
@@ -99,7 +99,12 @@ def test_segments():
     return result, found
 
 
-def test_keyword_association(result, found):
+def test_segments():
+    build_segment_result()
+
+
+def test_keyword_association():
+    result, found = build_segment_result()
     ranked = segments_for_keyword(result, "IPL")
     assert ranked[0]["segment_id"] == found["cricket"]["segment_id"]
     assert ranked[0]["share_of_keyword"] > 0.9
@@ -154,8 +159,8 @@ def test_hinglish_and_hindi_tokens():
 
 
 if __name__ == "__main__":
-    result, found = test_segments()
-    test_keyword_association(result, found)
+    test_segments()
+    test_keyword_association()
     test_insufficient_data()
     test_unanalyzed_and_short_texts()
     test_hinglish_and_hindi_tokens()

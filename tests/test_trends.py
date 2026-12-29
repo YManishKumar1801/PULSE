@@ -105,7 +105,7 @@ def test_classification_rules():
     print("classification rules ok")
 
 
-def test_topic_trends():
+def assert_topic_trends():
     result = detect_topic_trends(make_events(), n_topics=5)
     assert result["status"] == "ok", result["status"]
     assert result["window_hours"] == 24.0
@@ -149,6 +149,10 @@ def test_topic_trends():
     assert len(all_ids) == len(set(all_ids))
     print("topic trends ok")
     return result
+
+
+def test_topic_trends():
+    assert_topic_trends()
 
 
 def test_auto_topic_count_and_no_analysis():
